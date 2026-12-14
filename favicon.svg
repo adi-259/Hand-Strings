@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffb2a8"/>
+    <stop offset=".45" stop-color="#ff343d"/>
+    <stop offset="1" stop-color="#8b0016"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#5b0011"/><stop offset="1" stop-color="#050507"/></radialGradient>
+</defs>
+<rect width="256" height="256" rx="128" fill="url(#glow)"/>
+<circle cx="128" cy="128" r="119" fill="none" stroke="url(#red)" stroke-width="5"/>
+<path d="M72 48 Q99 29 126 55 Q153 83 183 62 Q194 54 193 44 Q199 73 174 82 Q143 92 119 68 Q99 48 83 65 L129 211 Q111 191 100 163 L66 79 Q59 64 72 48Z" fill="url(#red)" stroke="#ff7777" stroke-width="2"/>
+<g fill="none" stroke="#ff696e" stroke-width="2.2" stroke-linecap="round">
+  <path d="M111 82 L145 198"/><path d="M126 86 L157 191"/><path d="M141 88 L169 183"/><path d="M156 87 L180 174"/>
+</g>
+<path d="M146 111 Q162 101 178 109 L193 119 Q198 124 191 128 L178 132 L195 142 Q201 148 193 152 L181 154 L193 164 Q198 171 188 174 L174 167 L160 159 Q151 155 146 148 L135 139 Q128 133 135 127 Q140 122 147 127 L159 135 L151 123 Q145 116 146 111Z" fill="#08080b" stroke="url(#red)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M32 148 Q62 129 91 128 M180 128 Q209 127 226 108" fill="none" stroke="#ff343d" stroke-width="3" stroke-linecap="round"/>
+</svg>
