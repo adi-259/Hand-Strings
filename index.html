@@ -23,6 +23,7 @@
   #hud button:hover { border-color:var(--accent); }
   #start { position:fixed; inset:0; display:flex; flex-direction:column; gap:18px; align-items:center; justify-content:center;
     background:radial-gradient(circle at 50% 40%, #1a1030, #07080c 70%); text-align:center; padding:24px; }
+  .brand-mark { width:88px; height:88px; object-fit:contain; border-radius:50%; filter:drop-shadow(0 0 18px rgba(255,45,65,.28)); }
   #start h1 { margin:0; font-size:clamp(32px,6vw,56px); letter-spacing:.02em; }
   #start p { margin:0; max-width:520px; line-height:1.55; opacity:.85; }
   #start .row { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
@@ -46,6 +47,7 @@
 </div>
 
 <div id="start">
+  <img class="brand-mark" src="favicon.svg" alt="Hand Strings logo">
   <h1>Hand Strings</h1>
   <p>Pinch your thumb and index finger on both hands and pull them apart to stretch a glowing string.
      Let go to leave it hanging, then pluck it with a finger. Longer strings play lower notes.</p>
