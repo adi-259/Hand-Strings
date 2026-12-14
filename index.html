@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hand Strings</title>
+<title>Hand Strings — Virtual Air Harp</title>
+<meta name="description" content="Play a virtual harp with hand gestures, webcam tracking, or mouse and touch. Create glowing strings and pluck them in your browser.">
+<meta property="og:title" content="Hand Strings — Virtual Air Harp">
+<meta property="og:description" content="A gesture-controlled virtual harp built for the browser.">
+<meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="theme-color" content="#07080c">
 <style>
@@ -32,6 +36,16 @@
   #start button.primary { background:var(--accent); color:#1a0a16; border-color:transparent; font-weight:600; }
   #msg { min-height:1.4em; color:#ffb4b4; font-size:14px; }
   kbd { background:#ffffff1f; border-radius:4px; padding:1px 6px; font-size:12px; }
+  .site-meta { display:flex; flex-direction:column; align-items:center; gap:9px; margin-top:2px; font-size:13px; opacity:.78; }
+  .site-meta .byline { margin:0; }
+  .site-meta a { color:#ff9abf; text-decoration:none; border-bottom:1px solid rgba(255,154,191,.4); }
+  .site-meta a:hover { color:#fff; border-color:#fff; }
+  .tech-line { margin:0; font-size:12px; opacity:.72; }
+  @media (max-height:700px) {
+    #start { gap:12px; overflow-y:auto; justify-content:flex-start; padding-top:28px; padding-bottom:24px; }
+    .brand-mark { width:64px; height:64px; }
+    #start h1 { font-size:clamp(28px,5vw,44px); }
+  }
 </style>
 </head>
 <body>
@@ -57,6 +71,11 @@
   </div>
   <p id="msg"></p>
   <p style="font-size:13px;opacity:.6">Webcam video stays in your browser; nothing is uploaded. Mouse mode: drag to draw a string, sweep across it to pluck.</p>
+  <div class="site-meta">
+    <p class="byline">Created by <strong>Aditya Kumar</strong> · <a href="https://github.com/adi-259/Hand-Strings" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+    <p class="tech-line">Built with MediaPipe Hands · Canvas 2D · Web Audio API</p>
+    <p class="tech-line">Free to explore · Runs in your browser</p>
+  </div>
 </div>
 
 <script src="vendor/hands.js"></script>
